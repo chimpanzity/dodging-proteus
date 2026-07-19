@@ -1,6 +1,6 @@
 # Dodging Proteus — data and code
 
-Materials for **"Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching-pennies assay"** (Christopher Flynn Martin).
+Materials for **"Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay"** (Christopher Flynn Martin).
 
 This repository contains the analysis code and the lightweight trial-level data needed to reproduce the statistics reported in the manuscript. The full raw session corpus and the compiled workbook are archived separately on Zenodo (see **Data availability** below), because they are too large for a code repository.
 

@@ -1,7 +1,7 @@
 # OSF project — copy-paste text
 
 ## Project title
-Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching-pennies assay
+Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay
 
 ## Project description (short — for the OSF "Description" field)
 Data and materials for a study in which seven language models played 200-trial matching pennies against Proteus, an adaptive opponent that detects and exploits statistical regularities in a player's choices. Models played under a minimalist prompt and an informed prompt that named the game, described the opponent, and prescribed equilibrium play. Six of seven models won less often under the informed prompt. This project holds the full session corpus, the compiled dataset, and the reasoning-trace audit; the analysis and experiment code are in the linked GitHub repository.
@@ -24,7 +24,7 @@ Analysis and experiment code, plus a lightweight trial-level CSV that reproduces
 (added on posting)
 
 ### How to cite
-Martin, C. F. (2026). Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching-pennies assay. PsyArXiv. (added on posting)
+Martin, C. F. (2026). Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay. PsyArXiv. (added on posting)
 
 ### License
 CC-BY-4.0. Reuse permitted with attribution.

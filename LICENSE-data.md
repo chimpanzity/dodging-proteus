@@ -6,4 +6,4 @@ You are free to share and adapt the data for any purpose, provided you give appr
 
 Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Attribution: Martin, C. F. (2026). Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching-pennies assay.
+Attribution: Martin, C. F. (2026). Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.

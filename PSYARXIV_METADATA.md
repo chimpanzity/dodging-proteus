@@ -3,7 +3,7 @@
 Copy each field into the PsyArXiv "Add a preprint" form exactly as it appears in the PDF.
 
 ## Title
-Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching-pennies assay
+Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay
 
 ## Authors
 Christopher Flynn Martin
