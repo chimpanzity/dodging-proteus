@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the manuscript and the archived DOIs."
+title: "Dodging Proteus: data and analysis code"
+authors:
+  - family-names: Martin
+    given-names: Christopher Flynn
+    orcid: "https://orcid.org/0000-0002-6510-4594"
+license: MIT
+version: 1.0.0
+date-released: 2026-07-19
+preferred-citation:
+  type: article
+  title: "Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching-pennies assay"
+  authors:
+    - family-names: Martin
+      given-names: Christopher Flynn
+      orcid: "https://orcid.org/0000-0002-6510-4594"
+  year: 2026
