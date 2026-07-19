@@ -51,9 +51,9 @@ Python 3.10+. All results are deterministic (audit bootstrap seed 20260717; cali
 
 ## Data availability
 
-- **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, DOI `[OSF DOI — insert]`.
-- **Code (this repository):** https://github.com/[USER]/[REPO] (optionally archived at Zenodo, DOI `[Zenodo code DOI — insert]`).
-- **Preprint:** PsyArXiv, DOI `[PsyArXiv DOI — insert]`.
+- **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, https://doi.org/10.17605/OSF.IO/FM8SP
+- **Code (this repository):** https://github.com/chimpanzity/dodging-proteus
+- **Preprint:** PsyArXiv (DOI added on posting).
 
 ## License
 

@@ -6,8 +6,8 @@ code lives on GitHub (optionally archived to Zenodo for a versioned code DOI).
 ---
 
 All materials needed to reproduce every number in this paper are openly archived. The data are
-in an OSF project (DOI: [OSF-DOI]) and the analysis and experiment code is on GitHub
-(https://github.com/[USER]/[REPO][; archived at Zenodo, DOI: ZENODO-CODE-DOI]). The data release
+in an OSF project (DOI: https://doi.org/10.17605/OSF.IO/FM8SP) and the analysis and experiment code is on GitHub
+(https://github.com/chimpanzity/dodging-proteus[; archived at Zenodo, DOI: ZENODO-CODE-DOI]). The data release
 contains the raw session logs and trial-level data for the main study (98 sessions), the
 supplemental conditions (temperature sweep, ablations, and superficial relabeling), and the
 counterbalanced replication (56 sessions); the compiled data workbook; the Proteus implementation
