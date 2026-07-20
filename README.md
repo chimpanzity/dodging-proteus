@@ -1,16 +1,22 @@
-# Dodging Proteus — data and code
+# Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay
 
-Materials for **"Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay"** (Christopher Flynn Martin).
+**Christopher Flynn Martin** (ORCID [0000-0002-6510-4594](https://orcid.org/0000-0002-6510-4594))
+Indianapolis Zoological Society · Luddy School of Informatics, Computing, and Engineering, Indiana University
 
-This repository contains the analysis code and the lightweight trial-level data needed to reproduce the statistics reported in the manuscript. The full raw session corpus and the compiled workbook are archived separately on Zenodo (see **Data availability** below), because they are too large for a code repository.
+📄 **[Read the manuscript](manuscript/DodgingProteus_Preprint_v1.pdf)** — preprint version 1, July 2026. Not yet peer reviewed.
+
+Seven language models played 200-trial matching pennies against Proteus, an adaptive opponent from decision neuroscience that detects and exploits statistical regularities in a player's choices. Each model played under two prompts: a minimalist one stating only the objective, and an informed one that named the game, described the exploitative opponent, and prescribed the equilibrium strategy. **Six of the seven models won less often when told how to play unexploitably.** Joint analysis of marginal choice and sequential dependence resolves two failure modes that win rate alone conceals: predictable over-alternation behind balanced choice frequencies, and drift onto one side. The effect and both failure modes replicated in a prespecified counterbalanced run.
+
+This repository holds the manuscript, the experiment harness, the analysis code, and the lightweight trial-level data needed to reproduce every statistic in the paper. The full raw session corpus and the compiled workbook are archived on OSF (see **Data availability**).
 
 ## What is here
 
 ```
-task/    experiment harness — runs a model through the matching-pennies task against Proteus
-code/    analysis + verification scripts
-data/    lightweight trial-level and audit data (sufficient for every headline statistic)
-docs/    claim ledger, expected results, calibration spec, comparison rules
+manuscript/  the paper (PDF)
+task/        experiment harness — runs a model through the matching-pennies task against Proteus
+code/        analysis + verification scripts
+data/        lightweight trial-level and audit data (sufficient for every headline statistic)
+docs/        claim ledger, expected results, calibration spec, comparison rules
 ```
 
 ### task/
@@ -51,9 +57,13 @@ Python 3.10+. All results are deterministic (audit bootstrap seed 20260717; cali
 
 ## Data availability
 
+- **Manuscript:** [`manuscript/DodgingProteus_Preprint_v1.pdf`](manuscript/DodgingProteus_Preprint_v1.pdf) in this repository. Preprint server posting is in progress; a DOI will be added here when available.
 - **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, https://doi.org/10.17605/OSF.IO/FM8SP
 - **Code (this repository):** https://github.com/chimpanzity/dodging-proteus
-- **Preprint:** PsyArXiv (DOI added on posting).
+
+## Citation
+
+Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.* Manuscript and materials: https://github.com/chimpanzity/dodging-proteus ; data: https://doi.org/10.17605/OSF.IO/FM8SP
 
 ## License
 
