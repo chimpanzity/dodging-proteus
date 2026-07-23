@@ -61,15 +61,9 @@ Python 3.10+. All results are deterministic (audit bootstrap seed 20260717; cali
 - **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, https://doi.org/10.17605/OSF.IO/FM8SP
 - **Code (this repository):** https://github.com/chimpanzity/dodging-proteus
 
-## Citation
-
-Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.* Manuscript and materials: https://github.com/chimpanzity/dodging-proteus ; data: https://doi.org/10.17605/OSF.IO/FM8SP
 
 ## License
 
 - Code: MIT (see `LICENSE`).
 - Data: CC-BY-4.0 (see `LICENSE-data.md`).
 
-## Citation
-
-See `CITATION.cff`. If you use these materials, please cite the manuscript and the archived DOIs.
