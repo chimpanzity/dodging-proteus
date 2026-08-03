@@ -72,6 +72,3 @@ Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made lang
 - Code: MIT (see `LICENSE`).
 - Data: CC-BY-4.0 (see `LICENSE-data.md`).
 
-## Citation file
-
-See `CITATION.cff`. If you use these materials, please cite the manuscript and the archived DOIs.
