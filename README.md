@@ -3,9 +3,9 @@
 **Christopher Flynn Martin** (ORCID [0000-0002-6510-4594](https://orcid.org/0000-0002-6510-4594))
 Indianapolis Zoological Society · Luddy School of Informatics, Computing, and Engineering, Indiana University
 
-📄 **[Read the manuscript](manuscript/DodgingProteus_Preprint_v1.pdf)** — preprint version 1, July 2026. Not yet peer reviewed.
+📄 **[Read the manuscript](manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf)** — August 2026 preprint. Not peer reviewed.
 
-Seven language models played 200-trial matching pennies against Proteus, an adaptive opponent from decision neuroscience that detects and exploits statistical regularities in a player's choices. Each model played under two prompts: a minimalist one stating only the objective, and an informed one that named the game, described the exploitative opponent, and prescribed the equilibrium strategy. **Six of the seven models won less often when told how to play unexploitably.** Joint analysis of marginal choice and sequential dependence resolves two failure modes that win rate alone conceals: predictable over-alternation behind balanced choice frequencies, and drift onto one side. The effect and both failure modes replicated in a prespecified counterbalanced run.
+Seven language models played 200-trial matching pennies against Proteus, an adaptive opponent from decision neuroscience that detects and exploits statistical regularities in a player's choices. Each model played under two prompts: a minimalist one stating only the objective, and an informed one that named the game, described the exploitative opponent, and prescribed the equilibrium strategy. **Six of the seven models won less often when told how to play unexploitably.** Joint analysis of overall choice frequency and sequential dependence reveals signatures that win rate alone conceals: predictable over-alternation, sometimes despite near-balanced choice frequencies, and a persistent bias toward one action. A prespecified counterbalanced run reproduced the model-level framing effect, and the same two signatures recurred.
 
 This repository holds the manuscript, the experiment harness, the analysis code, and the lightweight trial-level data needed to reproduce every statistic in the paper. The full raw session corpus and the compiled workbook are archived on OSF (see **Data availability**).
 
@@ -57,19 +57,21 @@ Python 3.10+. All results are deterministic (audit bootstrap seed 20260717; cali
 
 ## Data availability
 
-- **Manuscript:** [`manuscript/DodgingProteus_Preprint_v1.pdf`](manuscript/DodgingProteus_Preprint_v1.pdf) in this repository. Preprint server posting is in progress; a DOI will be added here when available.
+- **Manuscript:** [`manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf`](manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf) in this repository. Deposited in IUScholarWorks, Indiana University's institutional repository: [IUSW-DOI]
+- **Code archive:** a frozen Zenodo snapshot is planned before journal submission; until then the
+  citable code is the tagged GitHub release above.
 - **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, https://doi.org/10.17605/OSF.IO/FM8SP
 - **Code (this repository):** https://github.com/chimpanzity/dodging-proteus
 
 ## Citation
 
-Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.* Manuscript and materials: https://github.com/chimpanzity/dodging-proteus ; data: https://doi.org/10.17605/OSF.IO/FM8SP
+Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.* IUScholarWorks, Indiana University. [IUSW-DOI] Data: https://doi.org/10.17605/OSF.IO/FM8SP Code: https://github.com/chimpanzity/dodging-proteus
 
 ## License
 
 - Code: MIT (see `LICENSE`).
 - Data: CC-BY-4.0 (see `LICENSE-data.md`).
 
-## Citation
+## Citation file
 
 See `CITATION.cff`. If you use these materials, please cite the manuscript and the archived DOIs.

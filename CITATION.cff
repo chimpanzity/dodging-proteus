@@ -7,7 +7,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-6510-4594"
 license: MIT
 version: 1.0.0
-date-released: 2026-07-19
+repository-code: "https://github.com/chimpanzity/dodging-proteus"
+date-released: 2026-08-03
 preferred-citation:
   type: article
   title: "Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay"
@@ -16,3 +17,7 @@ preferred-citation:
       given-names: Christopher Flynn
       orcid: "https://orcid.org/0000-0002-6510-4594"
   year: 2026
+  publisher:
+    name: "IUScholarWorks, Indiana University"
+  notes: "Preprint, not peer reviewed. Replace the doi field below with the IUScholarWorks DOI once issued."
+  doi: "[IUSW-DOI]"
