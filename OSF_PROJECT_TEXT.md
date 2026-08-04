@@ -4,7 +4,10 @@
 Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay
 
 ## Project description (short — for the OSF "Description" field)
-Data and materials for a study in which seven language models played 200-trial matching pennies against Proteus, an adaptive opponent that detects and exploits statistical regularities in a player's choices. Models played under a minimalist prompt and an informed prompt that named the game, described the opponent, and prescribed equilibrium play. Six of seven models won less often under the informed prompt. This project holds the full session corpus, the compiled dataset, and the reasoning-trace audit; the analysis and experiment code are in the linked GitHub repository.
+Data for the Protean Adversarial Choice Assay (PACA), in which seven language models each played 200-trial matching pennies against Proteus, an adaptive opponent drawn from macaque decision neuroscience that detects and exploits statistical regularities in a player's choices. Models played under a minimalist prompt stating only the objective and an informed prompt that named the game, described the exploitative opponent, and prescribed equilibrium play. Six of the seven won less often under the informed prompt. This project holds the full session corpus (98 main, 238 supplemental, and 56 counterbalanced replication sessions), the compiled workbook, and the reasoning-trace audit package.
+
+Preprint: https://doi.org/10.5281/zenodo.21781962
+Code: https://github.com/chimpanzity/dodging-proteus
 
 ## Wiki (longer — paste into the OSF project Wiki)
 
@@ -18,7 +21,7 @@ This project contains the data for the Protean Adversarial Choice Assay (PACA). 
 - **generation/** — the verbatim prompts and the Proteus opponent used to produce the sessions.
 
 ### Code
-Analysis and experiment code, plus a lightweight trial-level CSV that reproduces every headline statistic, are in the companion GitHub repository: https://github.com/chimpanzity/dodging-proteus (archived at Zenodo, [ZENODO-CODE-DOI])
+Analysis and experiment code, plus a lightweight trial-level CSV that reproduces every headline statistic, are in the companion GitHub repository: https://github.com/chimpanzity/dodging-proteus (archived at Zenodo, https://doi.org/10.5281/zenodo.21783451)
 
 ### Preprint
 Zenodo: https://doi.org/10.5281/zenodo.21781962

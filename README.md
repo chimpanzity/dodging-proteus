@@ -58,7 +58,7 @@ Python 3.10+. All results are deterministic (audit bootstrap seed 20260717; cali
 ## Data availability
 
 - **Manuscript:** [`manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf`](manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf) in this repository. Archived on Zenodo: https://doi.org/10.5281/zenodo.21781962
-- **Code archive (frozen snapshot of this repository):** Zenodo, [ZENODO-CODE-DOI]
+- **Code archive (frozen snapshot of this repository):** Zenodo, https://doi.org/10.5281/zenodo.21783451
 - **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, https://doi.org/10.17605/OSF.IO/FM8SP
 - **Code (this repository):** https://github.com/chimpanzity/dodging-proteus
 

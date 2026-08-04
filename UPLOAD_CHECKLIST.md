@@ -9,8 +9,8 @@ fix a typo in one copy.
 
 | Artifact | Home | Identifier |
 |---|---|---|
-| Data — session corpus, workbook, trace audit | OSF | `10.17605/OSF.IO/FM8SP` (live) |
-| Code — harness, analysis, verification | GitHub, archived to Zenodo | `[ZENODO-CODE-DOI]` |
+| Data — session corpus, workbook, trace audit | OSF | `10.17605/OSF.IO/FM8SP` ✅ |
+| Code — harness, analysis, verification | GitHub, archived to Zenodo | `10.5281/zenodo.21783451` ✅ |
 | Manuscript | Zenodo | `10.5281/zenodo.21781962` ✅ |
 | Visibility | ResearchGate | no DOI — points at Zenodo |
 
@@ -53,15 +53,18 @@ Pushed, and tagged `v1.0.0`.
 6. Cite the **concept DOI**, which always resolves to the latest version, not the version-specific
    one.
 
-## Phase 4 — Cross-link
-7. Fill both placeholders. Every unminted identifier is one greppable token:
+## Phase 4 — Cross-link  (paper side ✅ done)
+Paper DOI written into all bundle files; OSF description points at the preprint; the Zenodo record
+points back at OSF and GitHub. Remaining work here is the code DOI only.
+
+7. Fill the remaining placeholder. Every unminted identifier is one greppable token:
 
     ```
     grep -rn -- '-DOI\]' release/
     ```
 
     ~~`[ZENODO-PAPER-DOI]` — the manuscript~~ ✅ minted
-    `[ZENODO-CODE-DOI]` — the code archive
+    ~~`[ZENODO-CODE-DOI]` — the code archive~~ ✅ minted (concept DOI)
 
 8. Files holding them: `README.md`, `DATA_AVAILABILITY.md`, `OSF_PROJECT_TEXT.md`,
    `CITATION.cff`, `ZENODO_METADATA.md`. Commit and push.
@@ -84,8 +87,8 @@ Pushed, and tagged `v1.0.0`.
 ---
 
 ## Status
-- OSF data DOI: **live** — https://doi.org/10.17605/OSF.IO/FM8SP
+- OSF data DOI: **live**, description cross-links the preprint — https://doi.org/10.17605/OSF.IO/FM8SP
 - GitHub repo + `v1.0.0` tag: **live** — https://github.com/chimpanzity/dodging-proteus
 - Zenodo paper DOI: **live** — https://doi.org/10.5281/zenodo.21781962
-- Zenodo code DOI: not yet minted
+- Zenodo code DOI: **live** — https://doi.org/10.5281/zenodo.21783451  (concept DOI; version v1.0.1 is …452)
 - ResearchGate: not yet posted

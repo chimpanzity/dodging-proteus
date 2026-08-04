@@ -31,7 +31,7 @@ are included in the release in that state.
 - **For the journal version**, once the Zenodo snapshot is minted, change
   "are on GitHub (https://github.com/chimpanzity/dodging-proteus)" to
   "are on GitHub (https://github.com/chimpanzity/dodging-proteus; archived at Zenodo,
-  [ZENODO-CODE-DOI])".
+  https://doi.org/10.5281/zenodo.21783451)".
 - The preprint says "openly **available**", not "archived", because at preprint stage the code sits
   at a GitHub URL, which can be force-pushed, renamed, or deleted. Once the Zenodo snapshot exists,
   "archived" becomes accurate and can be restored for the journal version.

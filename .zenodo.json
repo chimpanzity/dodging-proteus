@@ -1,6 +1,6 @@
 {
   "title": "Dodging Proteus: data and analysis code",
-  "description": "Analysis and independent-verification code, and lightweight trial-level data, for the manuscript \"Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.\" The full raw session corpus and compiled workbook are archived in a companion Zenodo data deposit.",
+  "description": "Experiment harness, analysis, and independent-verification code, plus lightweight trial-level data, for the preprint \"Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay\" (https://doi.org/10.5281/zenodo.21781962). The full raw session corpus, the compiled workbook, and the reasoning-trace audit package are archived separately on OSF (https://doi.org/10.17605/OSF.IO/FM8SP).",
   "upload_type": "software",
   "creators": [
     {
@@ -18,5 +18,19 @@
     "sequential dependence",
     "behavioral game theory"
   ],
-  "access_right": "open"
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21781962",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/FM8SP",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
 }

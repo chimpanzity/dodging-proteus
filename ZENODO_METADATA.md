@@ -48,7 +48,7 @@ This is the field that ties the three artifacts together. Add:
 |---|---|---|
 | *is supplemented by* | `10.17605/OSF.IO/FM8SP` | the data on OSF |
 | *is supplemented by* | `https://github.com/chimpanzity/dodging-proteus` | the analysis and experiment code |
-| *is supplemented by* | `[ZENODO-CODE-DOI]` | the frozen code archive (add once minted) |
+| *is supplemented by* | `10.5281/zenodo.21783451` | the frozen code archive |
 
 ## Version
 Leave blank, or `August 2026`. Do not use an internal draft number.
