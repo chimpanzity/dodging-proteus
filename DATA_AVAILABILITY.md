@@ -2,8 +2,8 @@
 
 Fill the bracketed identifiers once minted; every one is written as [SOMETHING-DOI] so a single
 `grep -rn "\-DOI\]" release/` finds them all. Data lives on OSF (which supplies the cited DOI);
-code lives on GitHub, to be archived to Zenodo for a versioned code DOI before journal submission;
-the manuscript is deposited in IUScholarWorks.
+code lives on GitHub and is archived to Zenodo for a versioned code DOI; the manuscript is archived
+on Zenodo as a preprint with its own DOI.
 
 ---
 

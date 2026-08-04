@@ -18,6 +18,6 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-6510-4594"
   year: 2026
   publisher:
-    name: "IUScholarWorks, Indiana University"
-  notes: "Preprint, not peer reviewed. Replace the doi field below with the IUScholarWorks DOI once issued."
-  doi: "[IUSW-DOI]"
+    name: "Zenodo"
+  notes: "Preprint, not peer reviewed. Zenodo preprint, published 4 August 2026."
+  doi: "10.5281/zenodo.21781962"

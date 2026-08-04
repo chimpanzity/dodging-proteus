@@ -57,15 +57,14 @@ Python 3.10+. All results are deterministic (audit bootstrap seed 20260717; cali
 
 ## Data availability
 
-- **Manuscript:** [`manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf`](manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf) in this repository. Deposited in IUScholarWorks, Indiana University's institutional repository: [IUSW-DOI]
-- **Code archive:** a frozen Zenodo snapshot is planned before journal submission; until then the
-  citable code is the tagged GitHub release above.
+- **Manuscript:** [`manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf`](manuscript/Martin_DodgingProteus_Preprint_2026-08.pdf) in this repository. Archived on Zenodo: https://doi.org/10.5281/zenodo.21781962
+- **Code archive (frozen snapshot of this repository):** Zenodo, [ZENODO-CODE-DOI]
 - **Data (raw corpus + `PACA_Dataset.xlsx` + audit package):** OSF project, https://doi.org/10.17605/OSF.IO/FM8SP
 - **Code (this repository):** https://github.com/chimpanzity/dodging-proteus
 
 ## Citation
 
-Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.* IUScholarWorks, Indiana University. [IUSW-DOI] Data: https://doi.org/10.17605/OSF.IO/FM8SP Code: https://github.com/chimpanzity/dodging-proteus
+Martin, C. F. (2026). *Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay.* Zenodo. https://doi.org/10.5281/zenodo.21781962 Data: https://doi.org/10.17605/OSF.IO/FM8SP Code: https://github.com/chimpanzity/dodging-proteus
 
 ## License
 

@@ -18,15 +18,13 @@ This project contains the data for the Protean Adversarial Choice Assay (PACA). 
 - **generation/** — the verbatim prompts and the Proteus opponent used to produce the sessions.
 
 ### Code
-Analysis and experiment code, plus a lightweight trial-level CSV that reproduces every headline statistic, are in the companion GitHub repository: https://github.com/chimpanzity/dodging-proteus
-
-<!-- When the Zenodo snapshot exists, append: (archived at Zenodo, [ZENODO-CODE-DOI]) -->
+Analysis and experiment code, plus a lightweight trial-level CSV that reproduces every headline statistic, are in the companion GitHub repository: https://github.com/chimpanzity/dodging-proteus (archived at Zenodo, [ZENODO-CODE-DOI])
 
 ### Preprint
-IUScholarWorks, Indiana University: [IUSW-DOI]
+Zenodo: https://doi.org/10.5281/zenodo.21781962
 
 ### How to cite
-Martin, C. F. (2026). Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay. IUScholarWorks, Indiana University. [IUSW-DOI]
+Martin, C. F. (2026). Dodging Proteus: Prescribing unexploitable play made language models more exploitable in a closed-loop matching pennies assay. Zenodo. https://doi.org/10.5281/zenodo.21781962
 
 ### License
 CC-BY-4.0. Reuse permitted with attribution.
